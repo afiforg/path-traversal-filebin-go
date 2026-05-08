@@ -1,0 +1,2 @@
+This is the default fixture file for preview endpoint.
+It should be readable without traversal payloads.
